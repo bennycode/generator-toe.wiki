@@ -1,2 +1,3 @@
 - `npm link`
 - https://gist.github.com/coolaj86/1318304
+- http://pauldambra.github.io/2014/03/testing-with-browserstack-and-selenium.html

@@ -1,0 +1,2 @@
+- `npm link`
+- https://gist.github.com/coolaj86/1318304

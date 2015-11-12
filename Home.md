@@ -8,3 +8,8 @@
 
 ## Node
 - [Working with File Paths in Node.js](http://www.informit.com/articles/article.aspx?p=2266928&seqNum=2)
+
+## Modules
+- [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) — _A collection of common interactive command line user interfaces, used by Yeoman_
+- [minimatch](https://github.com/isaacs/minimatch) — _The matching library used internally by npm_
+- [node-glob](https://github.com/isaacs/node-glob) — _File pattern machter used by famous node projects like Grunt & Co._

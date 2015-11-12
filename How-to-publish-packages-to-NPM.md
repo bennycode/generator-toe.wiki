@@ -1,5 +1,10 @@
-Getting Started with NPM (as a developer)
-===
+# Getting Started with NPM (as a developer)
+
+## TL;DR
+
+- For local development: `npm link`
+- For publishing on npmjs.com: `npm publish ./`
+- For silently publishing on npmjs.com: `npm publish ./ --tag beta`
 
 If you haven't already set your NPM author info, now you should:
 

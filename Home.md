@@ -10,6 +10,7 @@
 
 ## Travis CI
 - [Testing JavaScript with Jasmine, Travis, and Karma](http://www.sitepoint.com/testing-javascript-jasmine-travis-karma/)
+- [PhantomJS and Travis CI](http://ariya.ofilabs.com/2012/03/phantomjs-and-travis-ci.html)
 
 ## Yeoman
 - [Build Your Own Yeoman Generator](http://code.tutsplus.com/tutorials/build-your-own-yeoman-generator--cms-20040)

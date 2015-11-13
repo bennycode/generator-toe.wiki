@@ -8,6 +8,9 @@
 ## Node
 - [Working with File Paths in Node.js](http://www.informit.com/articles/article.aspx?p=2266928&seqNum=2)
 
+## Travis CI
+- [Testing JavaScript with Jasmine, Travis, and Karma](http://www.sitepoint.com/testing-javascript-jasmine-travis-karma/)
+
 ## Yeoman
 - [Build Your Own Yeoman Generator](http://code.tutsplus.com/tutorials/build-your-own-yeoman-generator--cms-20040)
 

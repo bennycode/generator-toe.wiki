@@ -1,4 +1,6 @@
 - `npm link`
+- `npm publish ./`
+- `npm publish ./ --beta`
 - https://gist.github.com/coolaj86/1318304
 - http://pauldambra.github.io/2014/03/testing-with-browserstack-and-selenium.html
 

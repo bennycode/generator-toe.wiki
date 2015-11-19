@@ -68,6 +68,6 @@
 	- `grunt test_e2e_ts`
 - **dist**
 - **coverage**
-- **develop**
+- **dev**
 - **docs**
 - **deploy**

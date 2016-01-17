@@ -3,6 +3,7 @@
 - `npm publish ./ --beta`
 - https://gist.github.com/coolaj86/1318304
 - http://pauldambra.github.io/2014/03/testing-with-browserstack-and-selenium.html
+- `npm info generator-toe`
 
 ## Grunt
 - [Grunt.js: Tips & Tricks](https://quickleft.com/blog/grunt-js-tips-tricks/)
